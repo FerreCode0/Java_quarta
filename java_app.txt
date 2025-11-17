@@ -1,0 +1,8 @@
+final è una costante 
+static è una variabile che è condivisa con tutte le istanze della classe ed è un attributo di classe in quanto posso riferirmi a lui tramite la classe anche senza un'istanza
+memoria = 
+
+oggetti:
+l c gestisce solo dati omogenei e quindi hanno creato la programmazione ad oggetti, con java nasce l'intefaccia grafica per la gestione dei dati, bisogna gestire i crud (creare, leggere, aggiornare e cancellare
+
+dinamico=in c bidognava dargli la grandezza dentro java e python dinamico la grandezza dei vettori e dimamica quindi non ha una grandezza definita
